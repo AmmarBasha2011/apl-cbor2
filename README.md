@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة cbor2 للغة APL
 
 مكتبة cbor2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cbor2`.
